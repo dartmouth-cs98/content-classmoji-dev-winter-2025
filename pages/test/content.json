@@ -18,6 +18,17 @@
       "children": []
     },
     {
+      "id": "2e393a49-35e2-4a97-8581-c959c5d3b93d",
+      "type": "paragraph",
+      "props": {
+        "backgroundColor": "default",
+        "textColor": "default",
+        "textAlignment": "left"
+      },
+      "content": [],
+      "children": []
+    },
+    {
       "id": "991a95c0-d72d-4889-868b-5c9cccfbdcad",
       "type": "heading",
       "props": {
@@ -25,8 +36,7 @@
         "textColor": "default",
         "textAlignment": "left",
         "level": 1,
-        "isToggleable": false,
-        "step": true
+        "isToggleable": false
       },
       "content": [
         {
@@ -170,8 +180,7 @@
         "textColor": "default",
         "textAlignment": "left",
         "level": 1,
-        "isToggleable": false,
-        "step": true
+        "isToggleable": false
       },
       "content": [
         {
@@ -433,8 +442,7 @@
         "textColor": "default",
         "textAlignment": "left",
         "level": 1,
-        "isToggleable": false,
-        "step": true
+        "isToggleable": false
       },
       "content": [
         {
@@ -737,8 +745,7 @@
         "textColor": "default",
         "textAlignment": "left",
         "level": 1,
-        "isToggleable": false,
-        "step": true
+        "isToggleable": false
       },
       "content": [
         {
