@@ -18,17 +18,6 @@
       "children": []
     },
     {
-      "id": "2e393a49-35e2-4a97-8581-c959c5d3b93d",
-      "type": "paragraph",
-      "props": {
-        "backgroundColor": "default",
-        "textColor": "default",
-        "textAlignment": "left"
-      },
-      "content": [],
-      "children": []
-    },
-    {
       "id": "991a95c0-d72d-4889-868b-5c9cccfbdcad",
       "type": "heading",
       "props": {
@@ -362,6 +351,17 @@
           "styles": {}
         }
       ],
+      "children": []
+    },
+    {
+      "id": "f89098e6-a712-4a5f-9ae1-dc1021d2303c",
+      "type": "paragraph",
+      "props": {
+        "backgroundColor": "default",
+        "textColor": "default",
+        "textAlignment": "left"
+      },
+      "content": [],
       "children": []
     },
     {
