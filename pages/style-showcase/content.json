@@ -98,6 +98,17 @@
       "children": []
     },
     {
+      "id": "e4c4ea38-1c56-418b-aa3c-88764cd60354",
+      "type": "paragraph",
+      "props": {
+        "backgroundColor": "default",
+        "textColor": "default",
+        "textAlignment": "left"
+      },
+      "content": [],
+      "children": []
+    },
+    {
       "id": "sc-004",
       "type": "paragraph",
       "props": {
