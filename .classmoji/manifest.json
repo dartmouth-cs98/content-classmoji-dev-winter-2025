@@ -1,6 +1,28 @@
 {
   "repositories": {
-    "6592a0a8-e286-4873-92ea-f15cef127fb5": {
+    "d24b640e-2854-4683-8a73-731d65e8f72b": {
+      "pages": [],
+      "slides": [],
+      "assignments": {
+        "139799ee-8b52-48ee-bb7e-2ee88e10f401": {
+          "pages": [],
+          "slides": []
+        }
+      }
+    },
+    "134bed0c-305c-42c9-a8f5-a1b36b139a28": {
+      "pages": [],
+      "slides": [],
+      "assignments": {
+        "3c458219-2750-4388-b873-2f9f5ef5ea57": {
+          "pages": [
+            "style-showcase"
+          ],
+          "slides": []
+        }
+      }
+    },
+    "group-project": {
       "pages": [],
       "slides": [],
       "assignments": {
@@ -10,15 +32,50 @@
         }
       }
     },
-    "d950322d-5fd6-457e-880e-5ab738341cdd": {
+    "hello-world": {
       "pages": [],
       "slides": [],
       "assignments": {
         "9e74b07a-be29-4b53-8b96-6aba6a9af7ca": {
-          "pages": [],
+          "pages": [
+            "style-showcase",
+            "test"
+          ],
           "slides": []
         },
         "a8b8ecfc-9c9e-43ec-8334-f76ea0cb6359": {
+          "pages": [
+            "style-showcase"
+          ],
+          "slides": []
+        }
+      }
+    },
+    "bae372b8-1715-4afe-961a-d0534d0e4af9": {
+      "pages": [],
+      "slides": [],
+      "assignments": {
+        "2042064f-0ab6-408c-a504-1b3e4a4dea10": {
+          "pages": [],
+          "slides": []
+        }
+      }
+    },
+    "2faae14e-0b13-44f3-b9ef-ccb0cb073203": {
+      "pages": [],
+      "slides": [],
+      "assignments": {
+        "ed0ba555-543a-47a2-8075-e8c4f79e5863": {
+          "pages": [],
+          "slides": []
+        }
+      }
+    },
+    "c6cd8520-bd97-4995-b605-ee21d99c2e81": {
+      "pages": [],
+      "slides": [],
+      "assignments": {
+        "79477a5d-a10c-41c6-a36e-f7c94940fde4": {
           "pages": [],
           "slides": []
         }
@@ -26,10 +83,9 @@
     }
   },
   "general": {
-    "pages": [
-      "test",
-      "style-showcase"
-    ],
-    "slides": []
+    "pages": [],
+    "slides": [
+      "test-slides-intro"
+    ]
   }
 }
