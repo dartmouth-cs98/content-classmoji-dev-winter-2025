@@ -11,9 +11,7 @@
       }
     },
     "hello-world": {
-      "pages": [
-        "test"
-      ],
+      "pages": [],
       "slides": [],
       "assignments": {
         "9e74b07a-be29-4b53-8b96-6aba6a9af7ca": {
@@ -29,8 +27,11 @@
   },
   "general": {
     "pages": [
-      "style-showcase"
+      "style-showcase",
+      "test"
     ],
-    "slides": []
+    "slides": [
+      "my-test-slides"
+    ]
   }
 }
