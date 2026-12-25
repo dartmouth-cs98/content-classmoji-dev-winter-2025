@@ -30,8 +30,6 @@
       "style-showcase",
       "test"
     ],
-    "slides": [
-      "my-test-slides"
-    ]
+    "slides": []
   }
 }
