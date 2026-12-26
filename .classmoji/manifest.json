@@ -1,5 +1,10 @@
 {
   "repositories": {
+    "drawer-smoke-test": {
+      "pages": [],
+      "slides": [],
+      "assignments": {}
+    },
     "group-project": {
       "pages": [],
       "slides": [],
